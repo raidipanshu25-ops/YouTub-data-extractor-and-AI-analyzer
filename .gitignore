@@ -1,0 +1,31 @@
+# Python Virtual Environment
+venv/
+.venv/
+env/
+ENV/
+
+# Python caching & build artifacts
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.eggs/
+dist/
+build/
+*.egg-info/
+
+# Local Project Artifacts (large media & downloads)
+frames/
+downloads/
+*.tmp
+training_data.json
+
+# IDE / System files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.resolved
+task.md.resolved
+
